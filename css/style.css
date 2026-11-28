@@ -87,7 +87,8 @@ a:focus {
     overflow: hidden;
 }
 
-.top-bar .logo h1 {
+.top-bar .logo h1,
+.top-bar .logo .site-name {
     margin: 0;
     color: #030f27;
     font-size: 35px;
@@ -309,7 +310,9 @@ a:focus {
     letter-spacing: 1px;
 }
 
-.carousel .carousel-caption h1 {
+.carousel .carousel-caption h1,
+
+.carousel .carousel-caption .caption-title {
     color: #ffffff;
     font-size: 60px;
     font-weight: 700;
@@ -336,7 +339,8 @@ a:focus {
 }
 
 @media (max-width: 767.98px) {
-    .carousel .carousel-caption h1 {
+    .carousel .carousel-caption h1,
+    .carousel .carousel-caption .caption-title {
         font-size: 40px;
         font-weight: 700;
     }
@@ -354,7 +358,8 @@ a:focus {
 }
 
 @media (max-width: 575.98px) {
-    .carousel .carousel-caption h1 {
+    .carousel .carousel-caption h1,
+    .carousel .carousel-caption .caption-title {
         font-size: 30px;
         font-weight: 500;
     }
@@ -388,6 +393,8 @@ a:focus {
     background: #fdbe33;
 }
 
+.page-header h1,
+
 .page-header h2 {
     position: relative;
     color: #030f27;
@@ -396,6 +403,8 @@ a:focus {
     margin-bottom: 20px;
     padding-bottom: 5px;
 }
+
+.page-header h1,
 
 .page-header h2::after {
     position: absolute;
@@ -438,6 +447,8 @@ a:focus {
         padding: 60px 0;
     }
     
+    .page-header h1,
+    
     .page-header h2 {
         font-size: 45px;
     }
@@ -451,6 +462,8 @@ a:focus {
     .page-header {
         padding: 45px 0;
     }
+    
+    .page-header h1,
     
     .page-header h2 {
         font-size: 35px;
@@ -811,7 +824,7 @@ a:focus {
     margin: 45px 0;
     height: 100%;
     min-height: 500px;
-    background: linear-gradient(rgba(3, 15, 39, .9), rgba(3, 15, 39, .9)), url(../img/carousel-1.jpg);
+    background: linear-gradient(rgba(3, 15, 39, .9), rgba(3, 15, 39, .9)), url(../img/carousel-1.webp);
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -1137,7 +1150,7 @@ a:focus {
     margin: 45px 0;
     padding: 90px 0;
     text-align: center;
-    background: linear-gradient(rgba(3, 15, 39, .9), rgba(3, 15, 39, .9)), url(../img/carousel-1.jpg);
+    background: linear-gradient(rgba(3, 15, 39, .9), rgba(3, 15, 39, .9)), url(../img/carousel-1.webp);
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -2233,3 +2246,49 @@ a:focus {
         text-align: center;
     }
 }
+
+
+/* ===== Additions: SEO / blog / UX ===== */
+img { height: auto; }
+.top-bar a { color: inherit; }
+.footer-contact a { color: inherit; }
+.whatsapp-float { position: fixed; left: 20px; bottom: 20px; z-index: 99; width: 52px; height: 52px; border-radius: 50%; background: #25d366; color: #fff; font-size: 28px; line-height: 52px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,.3); }
+.whatsapp-float:hover { color: #fff; transform: scale(1.06); }
+
+/* FAQ (native <details>, no JS) */
+.faqs .faq-list { max-width: 860px; margin: 0 auto; }
+.faq-item { border: 1px solid #e3e6ea; margin-bottom: 10px; background: #fff; }
+.faq-item summary { cursor: pointer; padding: 14px 18px; font-weight: 600; color: #030f27; list-style: none; position: relative; padding-right: 44px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 18px; top: 10px; font-size: 22px; color: #fdbe33; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item .faq-answer { padding: 0 18px 14px; color: #666; }
+
+/* Blog */
+.blog .blog-item .blog-img img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; }
+.blog .blog-title h3 a { color: inherit; }
+.blog .blog-meta span { color: #fdbe33; }
+.page-header.page-header-post h1 { font-size: 34px; line-height: 1.3; max-width: 900px; margin-left: auto; margin-right: auto; }
+.single .single-content h2 { margin: 32px 0 14px; scroll-margin-top: 90px; }
+.single .single-content h3 { margin: 24px 0 10px; }
+.single .single-content ul, .single .single-content ol { margin-bottom: 18px; }
+.single .single-content table { width: 100%; margin-bottom: 20px; border-collapse: collapse; }
+.single .single-content th, .single .single-content td { border: 1px solid #dde1e6; padding: 8px 10px; }
+.single .single-content th { background: #f3f5f8; }
+.single .single-content blockquote { border-left: 4px solid #fdbe33; padding: 4px 18px; margin: 20px 0; color: #555; }
+.post-meta span { margin-right: 18px; color: #777; font-size: 14px; }
+.post-meta i { color: #fdbe33; margin-right: 4px; }
+.post-toc { background: #f3f5f8; border-left: 4px solid #fdbe33; padding: 14px 20px; margin: 18px 0 24px; }
+.post-toc ul { margin: 8px 0 0; padding-left: 18px; }
+.post-faq { margin-top: 30px; }
+.single .single-tags span { display: inline-block; margin: 0 5px 5px 0; padding: 4px 12px; border: 1px solid #fdbe33; color: #030f27; font-size: 14px; }
+.post-sidebar > div { background: #f3f5f8; padding: 22px; margin-bottom: 24px; }
+.post-sidebar h3 { font-size: 20px; margin-bottom: 14px; }
+.post-cta { background: #030f27 !important; color: #fff; }
+.post-cta h3, .post-cta p { color: #fff; }
+.post-cta .btn { margin-bottom: 12px; }
+.post-cta-link { display: block; color: #fdbe33; padding: 3px 0; }
+.post-related a { display: block; padding: 8px 0; border-bottom: 1px solid #dde1e6; color: #030f27; }
+.post-related a:last-child { border-bottom: 0; }
+.post-related small { display: block; color: #777; }
+@media (max-width: 767.98px) { .page-header.page-header-post h1 { font-size: 24px; } }

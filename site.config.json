@@ -1,0 +1,80 @@
+{
+  "_help": "Edit this file once. Everything (SEO tags, sitemap, schema, header, footer, blog) is rebuilt from it by `npm run build`.",
+  "siteUrl": "https://REPLACE-WITH-YOUR-LIVE-URL",
+  "businessName": "MKN Constructions",
+  "tagline": "Building, renovation and interior contractors in Chandigarh",
+  "phone": "+91 73077 20770",
+  "phoneIntl": "+917307720770",
+  "whatsappNumber": "917307720770",
+  "email": "mknconst@gmail.com",
+  "hoursText": "Mon - Fri, 8:00 - 9:00",
+  "address": {
+    "street": "#770, Sector 41-A",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "postalCode": "160036",
+    "country": "IN"
+  },
+  "areaServed": [
+    "Chandigarh",
+    "Mohali",
+    "Panchkula",
+    "Zirakpur"
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/p/MKN-Constructions-100063761995203/",
+    "youtube": "https://www.youtube.com/@mknconstructions",
+    "instagram": "https://www.instagram.com/mknrehab/"
+  },
+  "defaultOgImage": "img/carousel-2.webp",
+  "contactForm": {
+    "_help": "Free: create a key at https://web3forms.com (enter mknconst@gmail.com) and paste it here. Until then the form opens the visitor's email app instead.",
+    "web3formsAccessKey": ""
+  },
+  "author": {
+    "name": "MKN Constructions Team",
+    "bio": "The MKN Constructions team plans and builds homes, renovations and interiors across Chandigarh, Mohali and Panchkula. Questions about your project? Call or WhatsApp us.",
+    "image": "img/about.webp"
+  },
+  "blog": {
+    "_help1": "Paste the 'Publish to web > CSV' link of your Google Sheet here. Leave empty to use only content/posts.csv and content/posts/*.md",
+    "sheetCsvUrl": "",
+    "postsPerPage": 9,
+    "defaultImages": [
+      "img/blog-1.webp",
+      "img/blog-2.webp",
+      "img/blog-3.webp"
+    ],
+    "_help2": "Rows with a blank publish_date are scheduled automatically, in sheet order, this many days apart (starting after the last dated post, or from startDate).",
+    "autoScheduleEveryDays": 3,
+    "startDate": "2026-12-01",
+    "_help3": "Rows with status 'draft' are never published. Blank or 'ready' = publish on its date.",
+    "timezoneOffset": "+05:30"
+  },
+  "internalLinks": [
+    {
+      "phrase": "house construction",
+      "url": "service.html"
+    },
+    {
+      "phrase": "building construction",
+      "url": "service.html"
+    },
+    {
+      "phrase": "house renovation",
+      "url": "service.html"
+    },
+    {
+      "phrase": "home renovation",
+      "url": "service.html"
+    },
+    {
+      "phrase": "interior design",
+      "url": "service.html"
+    },
+    {
+      "phrase": "free quote",
+      "url": "contact.html"
+    }
+  ]
+}
