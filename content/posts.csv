@@ -1,0 +1,8 @@
+title,slug,publish_date,status,category,tags,keywords,meta_description,excerpt,image,image_alt,author,faq,content
+"Example: How Much Does Waterproofing Cost? (delete this row)",,,draft,Repairs,"waterproofing, terrace","terrace waterproofing Chandigarh","Short description for Google (140-155 characters).","One or two sentence summary shown on the blog cards.",,"Alt text describing the image",,"Question one? :: Answer one. || Question two? :: Answer two.","## First heading
+
+Write the article in Markdown here. Use ## for headings, - for bullet lists and **bold** for emphasis.
+
+## Second heading
+
+More text."

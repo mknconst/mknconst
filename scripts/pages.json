@@ -1,0 +1,37 @@
+{
+  "index.html": {
+    "title": "Construction Company in Chandigarh | House Construction & Renovation – MKN Constructions",
+    "description": "MKN Constructions: building contractors in Chandigarh, Mohali & Panchkula. House construction, renovation, interior design, architecture and demolition. Call +91 73077 20770.",
+    "nav": "home", "type": "home", "faq": true, "latestPosts": true
+  },
+  "about.html": {
+    "title": "About MKN Constructions | Building Contractors in Chandigarh",
+    "description": "25 years of building and renovation experience in the Chandigarh tricity. Meet MKN Constructions and see how we plan, build and hand over your project.",
+    "nav": "about", "h1": "About Us", "crumb": "About Us"
+  },
+  "service.html": {
+    "title": "Construction, Renovation & Interior Services in Chandigarh | MKN Constructions",
+    "description": "Building construction, house renovation, architecture design, interior design, repair work and demolition across Chandigarh, Mohali and Panchkula.",
+    "nav": "service", "h1": "Our Services", "crumb": "Services", "faq": true
+  },
+  "portfolio.html": {
+    "title": "Our Projects | Construction & Renovation Work in Chandigarh – MKN Constructions",
+    "description": "Browse construction, renovation and interior projects completed by MKN Constructions in Chandigarh and nearby cities.",
+    "nav": "portfolio", "h1": "Our Projects", "crumb": "Projects"
+  },
+  "contact.html": {
+    "title": "Contact MKN Constructions | Get a Free Quote in Chandigarh",
+    "description": "Call +91 73077 20770 or send us your requirement for house construction, renovation or interiors in Chandigarh, Mohali and Panchkula. Free quote.",
+    "nav": "contact", "h1": "Contact Us", "crumb": "Contact"
+  },
+  "team.html": {
+    "title": "Our Team | MKN Constructions",
+    "description": "Meet the MKN Constructions team.",
+    "nav": "team", "h1": "Our Team", "crumb": "Team", "noindex": true
+  },
+  "404.html": {
+    "title": "Page not found | MKN Constructions",
+    "description": "This page could not be found.",
+    "nav": "", "noindex": true
+  }
+}
