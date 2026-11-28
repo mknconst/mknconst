@@ -403,9 +403,7 @@ a:focus {
     margin-bottom: 20px;
     padding-bottom: 5px;
 }
-
-.page-header h1,
-
+.page-header h1::after,
 .page-header h2::after {
     position: absolute;
     content: "";
